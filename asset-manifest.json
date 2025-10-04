@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CALLY-DESIGN/static/css/main.d080bc78.css",
+    "main.js": "/CALLY-DESIGN/static/js/main.3289b048.js",
+    "index.html": "/CALLY-DESIGN/index.html",
+    "main.d080bc78.css.map": "/CALLY-DESIGN/static/css/main.d080bc78.css.map",
+    "main.3289b048.js.map": "/CALLY-DESIGN/static/js/main.3289b048.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d080bc78.css",
+    "static/js/main.3289b048.js"
+  ]
+}
